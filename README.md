@@ -21,7 +21,8 @@ To create orthographic view of given 3D model
 
 4. Click **Finish Sketch**, go to **Create → Extrude**, set the operation to **New Component** in the dialog box and extrude the profile by 4 mm.
 
-<img width="482" height="377" alt="Base extrusion" src="https://github.com/user-attachments/assets/89066dd2-ed32-4fc8-8298-8cb45dee4c59" />
+<img width="482" height="377" alt="Screenshot 2026-12-04 192016" src="https://github.com/user-attachments/assets/48c921d4-53e6-4e30-8e14-4d0baf5270e0" />
+
 
 5. Select the bottom face of this base and click **Create Sketch**.
 
