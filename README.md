@@ -45,8 +45,8 @@ To create orthographic view of given 3D model
 <img width="281" height="395" alt="Four legs" src="https://github.com/user-attachments/assets/e3b73d33-c9ea-4cdf-a65f-f5b266c02382" />
 
 11. Open **Assemble → Joint**. First select the top face of one leg and then the square cut at the bottom of the base, so that the leg is joined under the base. Repeat the same for the other legs.
+<img width="562" height="307" alt="Screenshot 2026-12-04 192046" src="https://github.com/user-attachments/assets/90501fa4-11df-41bf-a8ef-759508d48426" />
 
-<img width="562" height="307" alt="Joint assembly" src="https://github.com/user-attachments/assets/aac66478-9a9e-40cf-a00f-2601bade72d3" />
 
 <img width="330" height="370" alt="Completed assembly" src="https://github.com/user-attachments/assets/011f6e61-91c3-4847-984c-4b76f41d3673" />
 
